@@ -1,0 +1,88 @@
+/* AddPerson Component Styles */
+.add-person-container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.add-person-card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.add-person-card h1 {
+  color: #003366;
+  font-size: 24px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.add-person-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.add-person-card .form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-person-card .form-group label {
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #333;
+}
+
+.add-person-card .form-group input,
+.add-person-card .form-group select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.add-person-card .form-group input:focus,
+.add-person-card .form-group select:focus {
+  border-color: #003366;
+  box-shadow: 0 0 0 3px rgba(0, 51, 102, 0.1);
+}
+
+.form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.save-button {
+  flex: 1;
+  background-color: #00a86b;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.save-button:hover {
+  background-color: #008854;
+}
+
+.cancel-button {
+  flex: 1;
+  background-color: #999;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+}
+
+.cancel-button:hover {
+  background-color: #777;
+}
